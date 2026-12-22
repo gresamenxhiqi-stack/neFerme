@@ -1,0 +1,14 @@
+{
+  "name": "neferme",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Treg online për produkte lokale nga fermerët",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node --test"
+  },
+  "dependencies": {
+    "express": "^5.1.0"
+  }
+}
